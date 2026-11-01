@@ -29,7 +29,7 @@ const OFFER_2027 = {
 			"speakers": 40,
 			"mentors": 11
 		},
-		"community_members": "3,300+",
+		"community_members": "3,600+",
 		"manager_and_above": "69%",
 		"newsletter_opens_per_issue": "1,500+",
 		"newsletter_subscribers": "2,900+",
@@ -240,6 +240,40 @@ const OFFER_2027 = {
 				}
 			]
 		},
+		"case_studies": {
+			"kicker": "Case studies",
+			"title": "How ELC helped our partners.",
+			"items": [
+				{
+					"company": "Ataccama",
+					"logo": "case-ataccama.png",
+					"line": "Meetups full to the roof: 316 applied for 120 seats at their HQ.",
+					"url": "https://www.engineeringleaders.io/partner/ataccama/review/2026/"
+				},
+				{
+					"company": "Everpure",
+					"logo": "case-everpure.png",
+					"line": "Contract: 2 speakers. Delivered: 4 speakers on 5 ELC stages, Prague and Kraków.",
+					"url": "https://www.engineeringleaders.io/partner/everpure/review/2026/"
+				},
+				{
+					"company": "Apify",
+					"logo": "case-apify.png",
+					"line": "2 ELC meetups at their Prague office, VP Product and Head of Data on the ELC 2026 stage.",
+					"url": "https://www.engineeringleaders.io/partner/apify/review/2026/"
+				},
+				{
+					"company": "Barclays",
+					"logo": "case-barclays.png",
+					"line": "ELC meetup #32 at Barclays, their CTO Luboš Housa on stage, rated 4.5/5.",
+					"url": "https://www.engineeringleaders.io/partner/barclays/review/2026/"
+				}
+			],
+			"statistics": {
+				"label": "See the community in numbers",
+				"url": "https://www.engineeringleaders.io/statistics/"
+			}
+		},
 		"goals": [
 			{
 				"id": "hire",
@@ -354,6 +388,12 @@ const OFFER_2027 = {
 					"A podcast episode and 3 months of social posts and videos (Luminary)",
 					"A renewal price for the next edition"
 				]
+			},
+			"community": {
+				"kicker": "After the report",
+				"text": "The people you meet on 22 April belong to a community of 3,600+ engineering leaders. It meets 12 times a year in Prague, Brno, Bratislava and Kraków, so your team can keep meeting them long after the report.",
+				"link": "https://www.engineeringleaders.io/",
+				"link_label": "See the community"
 			}
 		},
 		"hiring_evidence": "Apify: 295 applications to its latest ELC meetup. Ataccama: 106 leaders checked in at its HQ meetup.",
