@@ -70,7 +70,6 @@ export const TICKET_INCLUDES_2026 = [
   "Full conference access: every main-stage talk",
   "Deep-dive workshops included (no extra charge)",
   "1:1 mentoring sessions",
-  "Experience zones",
   "All-day catering and the afterparty",
 ] as const;
 

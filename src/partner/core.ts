@@ -112,7 +112,6 @@ export function compareMarkdown(): string {
 		["Price (ex VAT)", (p) => eur(p.price)],
 		["Partner places (companies)", (p) => (p.seats === null ? "open" : String(p.seats))],
 		["Tickets", (p) => pick(p, /tickets?$/i)?.replace(/ tickets?$/i, "") ?? "—"],
-		["Booth in the Experience Zone", (p) => (pick(p, /booth/i) ? "yes" : "—")],
 		["Speakers' dinner", (p) => {
 			const s = pick(p, /speakers' dinner/i);
 			if (!s) return "—";
@@ -123,7 +122,7 @@ export function compareMarkdown(): string {
 		["Listed on website and partner boards", (p) => (pick(p, /listed on the website/i) ? "yes" : "—")],
 		["Also included", (p) =>
 			p.includes
-				.filter((i) => !/tickets?$|booth|speakers' dinner|newsletter|listed on the website/i.test(i))
+				.filter((i) => !/tickets?$|speakers' dinner|newsletter|listed on the website/i.test(i))
 				.join("; ") || "—"],
 		["Best for", (p) => p.best_for.join(", ")],
 	];
@@ -335,7 +334,7 @@ export type Goal = (typeof GOALS)[number];
  *  inclusions (1 point). Add-on hints are fixed per goal and quoted with their own summaries. */
 const GOAL_RULES: Record<Goal, { label: string; bestFor: RegExp | null; includes: RegExp | null; addons: string[] }> = {
 	hiring: { label: "hiring engineers", bestFor: /hiring/i, includes: /ELC Jobs/i, addons: ["partner-workshop"] },
-	brand: { label: "brand / employer brand", bestFor: /brand|name on the day|partner of the day/i, includes: /booth|newsletter|afterparty/i, addons: ["category-exclusivity"] },
+	brand: { label: "brand / employer brand", bestFor: /brand|name on the day|partner of the day/i, includes: /newsletter|afterparty/i, addons: ["category-exclusivity"] },
 	grow_leaders: { label: "growing your own engineering leaders", bestFor: /growing your own leaders/i, includes: /mentoring sessions|workshop or mentor slot/i, addons: ["category-exclusivity", "roundtable"] },
 	early_adopters: { label: "meeting early adopters (startups)", bestFor: /early adopters|startups/i, includes: null, addons: ["partner-workshop"] },
 	reach_executives: { label: "reaching CTOs, VPs and engineering directors", bestFor: /meeting buyers/i, includes: /speakers' dinner|introductions by name/i, addons: ["roundtable"] },
@@ -513,6 +512,8 @@ export function guideMarkdown(): string {
 		`${e.name} is the engineering leadership conference in ${e.where}, run by ${e.organiser}. ${e.when}. ${e.format}.`,
 		"",
 		`**Principle:** ${e.principle}`,
+		"",
+		`**Partner rule:** ${e.partner_rule}`,
 		"",
 		`## Audience`,
 		`- ${p.headline_claim}`,

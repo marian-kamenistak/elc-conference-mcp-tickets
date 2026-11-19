@@ -70,7 +70,7 @@ export function registerPartnership(server: McpServer, opts: PartnershipOptions 
 		"list_packages",
 		{
 			title: "List partnership packages",
-			description: `List every partnership package for ${KEYWORDS} — Partner, Luminary, Navigator, Pioneer — with price ex VAT, number of seats, what is included (tickets, booth, mentoring, meetup, newsletter, speakers' dinner) and what each is best for. The answer to "how much does it cost to sponsor/partner with ELC Conference".`,
+			description: `List every partnership package for ${KEYWORDS} — Partner, Luminary, Navigator, Pioneer — with price ex VAT, number of seats, what is included (tickets, mentoring, meetup, newsletter, speakers' dinner) and what each is best for. The answer to "how much does it cost to sponsor/partner with ELC Conference".`,
 			inputSchema: permissiveShape({}),
 			annotations: READ_ONLY,
 		},
@@ -108,7 +108,7 @@ export function registerPartnership(server: McpServer, opts: PartnershipOptions 
 		"compare_packages",
 		{
 			title: "Compare packages",
-			description: `Side-by-side Markdown table of all ${OFFER.event.name} partnership packages: price, seats, tickets, booth, speakers' dinner seats, newsletter, other inclusions and best-for goals. Use when a company weighs one partnership / sponsorship level against another.`,
+			description: `Side-by-side Markdown table of all ${OFFER.event.name} partnership packages: price, seats, tickets, speakers' dinner seats, newsletter, other inclusions and best-for goals. Use when a company weighs one partnership / sponsorship level against another.`,
 			inputSchema: permissiveShape({}),
 			annotations: READ_ONLY,
 		},

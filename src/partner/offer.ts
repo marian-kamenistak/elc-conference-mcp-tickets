@@ -31,7 +31,7 @@ export interface Offer {
 	updated: string;
 	currency: string;
 	vat: string;
-	event: { name: string; when: string; date?: string; where: string; format: string; organiser: string; principle: string };
+	event: { name: string; when: string; date?: string; where: string; format: string; organiser: string; principle: string; partner_rule: string };
 	proof: {
 		attendees_2026: string;
 		attendees_target_2027: string;

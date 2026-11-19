@@ -68,5 +68,5 @@ reaches www.elc-conference.io/partner/api/offer (elc-conference-ai Worker).
 
 - [ ] `npm test` and `npm run cf-typegen && npm run type-check` exit 0
 - [ ] `tools/list` on `https://mcp.elc-conference.io/mcp` returns 19 tools (17 in `src/menu.ts` + get-started + get_more_tools)
-- [ ] GET https://www.elc-conference.io/mcp 200 HTML, /mcp/info 200 JSON; `bash ../web/elc-conference-ai/scripts/verify.sh` prints ALL CHECKS PASSED
+- [ ] GET https://www.elc-conference.io/mcp 200 HTML, /mcp/info 200 JSON; `bash ../web/elcc-web/edge/scripts/verify.sh` prints ALL CHECKS PASSED
 - [ ] 60s `npx wrangler tail elc-conference-mcp --format json`: zero `console.error`, zero exceptions

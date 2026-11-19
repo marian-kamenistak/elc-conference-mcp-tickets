@@ -2,8 +2,8 @@
 // Do not edit by hand: change the canonical JSON, then run `node scripts/sync-offer.mjs`.
 // Same data as https://www.elc-conference.io/partner/ (prices EUR, ex VAT).
 const OFFER_2027 = {
-	"version": "2027.3",
-	"updated": "2026-10-08",
+	"version": "2027.4",
+	"updated": "2026-11-13",
 	"currency": "EUR",
 	"vat": "Prices are ex VAT.",
 	"event": {
@@ -13,6 +13,7 @@ const OFFER_2027 = {
 		"format": "One day: main-stage talks, hands-on workshops, a mentoring zone",
 		"organiser": "Engineering Leaders Community (ELC)",
 		"principle": "A paid slot on the ELC main stage does not exist. Every speaker wins the stage with their topic and their track record. Partners’ speakers apply through the call for speakers and go through the same selection.",
+		"partner_rule": "No booths and no sales staff: partners send their engineers and leaders. ELC coaches partners’ speakers before they apply through the call for speakers, and they go through the same selection as everyone else.",
 		"expected_attendees_2027": "500",
 		"budget_fit": "Companies budget for two things ELC can serve: hiring and marketing. Every package names which one it is for, what happens before, during and after the day, and what the report after the day counts.",
 		"date": "2027-04-22",
@@ -201,8 +202,8 @@ const OFFER_2027 = {
 					"year": 2026,
 					"bought": "Navigator partner 2026",
 					"got": "Its Partner Director of Engineering won a main-stage slot through the call for speakers. Logo on the main screen, 5 tickets, a seat at the speakers’ dinner.",
-					"photo": "elc26-0039",
-					"photo_alt": "Partner logos on the main screen, 2026",
+					"photo": "elc26-0030",
+					"photo_alt": "Microsoft among the speaker companies on the main screen, 2026",
 					"quote": null
 				},
 				{
@@ -210,9 +211,9 @@ const OFFER_2027 = {
 					"logo": "partner-make.webp",
 					"year": 2026,
 					"bought": "Navigator partner 2026",
-					"got": "A booth in the Experience Zone staffed by its own engineers, all day in front of 400+ leaders. Logo on the main screen.",
-					"photo": "elc26-0213",
-					"photo_alt": "The make booth in the Experience Zone, 2026",
+					"got": "Its own engineers in the room all day, in front of 400+ leaders. Logo on the main screen.",
+					"photo": "elc26-0039",
+					"photo_alt": "Make among the partner logos on the main screen, 2026",
 					"quote": null
 				},
 				{
@@ -280,9 +281,9 @@ const OFFER_2027 = {
 				"legend": "Hire",
 				"budget": "hiring",
 				"title": "Hire engineers and engineering managers",
-				"text": "Partners hire 2.7 people a month from the ELC community. Apify had 295 applications to its latest ELC meetup; Ataccama had 106 leaders at its HQ meetup. Your open roles at the booth, on ELC Jobs and in the newsletter; your people meet candidates at the conference, the meetups and the speakers’ dinner.",
-				"short": "2.7 hires a month from the community. Apify: 295 applications to its latest ELC meetup. Your roles at the booth, on ELC Jobs, in the newsletter.",
-				"counts": "Applications on ELC Jobs, booth visits, introductions made.",
+				"text": "Partners hire 2.7 people a month from the ELC community. Apify had 295 applications to its latest ELC meetup; Ataccama had 106 leaders at its HQ meetup. Your open roles on ELC Jobs and in the newsletter; your people meet candidates at the conference, the meetups and the speakers’ dinner.",
+				"short": "2.7 hires a month from the community. Apify: 295 applications to its latest ELC meetup. Your roles on ELC Jobs and in the newsletter.",
+				"counts": "Applications on ELC Jobs, introductions made.",
 				"fit": [
 					"Navigator",
 					"Luminary"
@@ -295,9 +296,9 @@ const OFFER_2027 = {
 				"legend": "Sell",
 				"budget": "marketing",
 				"title": "Meet the people who buy engineering tools",
-				"text": "59 CTOs and 130 engineering leaders in one room. A booth, 5 introductions by name, the speakers’ dinner you host, a closed roundtable on your topic, and a partner workshop with the contacts of attendees who opt in.",
-				"short": "59 CTOs and 130 engineering leaders in one room. A booth, introductions by name, the dinner you host, a roundtable, a workshop with opt-in contacts.",
-				"counts": "Introductions made, opt-in contacts, roundtable guests, booth visits.",
+				"text": "59 CTOs and 130 engineering leaders in one room. 5 introductions by name, the speakers’ dinner you host, a closed roundtable on your topic, and a partner workshop with the contacts of attendees who opt in.",
+				"short": "59 CTOs and 130 engineering leaders in one room. Introductions by name, the dinner you host, a roundtable, a workshop with opt-in contacts.",
+				"counts": "Introductions made, opt-in contacts, roundtable guests.",
 				"fit": [
 					"Luminary"
 				],
@@ -305,8 +306,8 @@ const OFFER_2027 = {
 					"roundtable",
 					"partner-workshop"
 				],
-				"photo": "elc26-0213",
-				"alt": "A partner booth in the Experience Zone"
+				"photo": "elc26-0026",
+				"alt": "Leaders in conversation at ELC Conference 2026"
 			},
 			{
 				"id": "grow",
@@ -372,7 +373,7 @@ const OFFER_2027 = {
 				"title": "On the day",
 				"when": "22 April 2027, Prague",
 				"items": [
-					"Your booth in the Experience Zone, your tickets, your seats at the speakers’ dinner",
+					"Your engineers and leaders in the room: your tickets and your seats at the speakers’ dinner",
 					"Named from the stage at the opening",
 					"Your workshop, mentor slot or roundtable",
 					"You host the speakers’ dinner and the afterparty carries your name (Luminary)",
@@ -383,7 +384,7 @@ const OFFER_2027 = {
 				"title": "After the day",
 				"when": "Within 30 days",
 				"items": [
-					"A report: tickets used, booth visits, workshop registrations, newsletter opens and clicks, introductions made (see the sample)",
+					"A report: tickets used, workshop registrations, newsletter opens and clicks, introductions made (see the sample)",
 					"The opt-in contacts from your workshop or roundtable",
 					"A podcast episode and 3 months of social posts and videos (Luminary)",
 					"A renewal price for the next edition"
@@ -419,13 +420,12 @@ const OFFER_2027 = {
 				"The afterparty in your name: your welcome word, your name in the programme and on site",
 				"A workshop or mentor slot for your leader; your speaker can apply for the main stage (same selection as everyone else)",
 				"5 introductions by name, booked by us at the speakers’ dinner, the mentoring zone and the roundtable",
-				"Booth in the Experience Zone",
 				"Dedicated newsletter to 2,900+ subscribers; your open roles on ELC Jobs for 3 months",
 				"Logo in all media coverage, on the main screen, on site and in every attendee email; a podcast episode and 3 months of social posts and videos",
-				"A report within 30 days: tickets used, booth visits, workshop registrations, newsletter opens and clicks, introductions made",
+				"A report within 30 days: tickets used, workshop registrations, newsletter opens and clicks, introductions made",
 				"Listed on the website and partner boards"
 			],
-			"measurable": "Introductions made, newsletter opens and clicks, applications on ELC Jobs, booth visits."
+			"measurable": "Introductions made, newsletter opens and clicks, applications on ELC Jobs."
 		},
 		{
 			"id": "navigator",
@@ -440,15 +440,14 @@ const OFFER_2027 = {
 			],
 			"includes": [
 				"5 tickets",
-				"Booth in the Experience Zone, your open roles promoted at it",
 				"1 month on the ELC Jobs platform and your roles in one newsletter issue",
 				"1 seat at the speakers’ dinner",
 				"Named from the stage at the opening",
 				"Logo in media coverage, on the main screen, on site and in every attendee email; social posts about your partnership",
-				"A report within 30 days: tickets used, booth visits, applications on ELC Jobs",
+				"A report within 30 days: tickets used, applications on ELC Jobs",
 				"Listed on the website and partner boards"
 			],
-			"measurable": "Applications on ELC Jobs, booth visits."
+			"measurable": "Applications on ELC Jobs."
 		},
 		{
 			"id": "pioneer",
