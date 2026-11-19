@@ -37,7 +37,7 @@ export function conferenceInfoText(): string {
     `- Photos and videos: ${CONFERENCE.gallery}`,
     `- Partner with the conference: ${CONFERENCE.partnerPage}`,
     "",
-    "What a ticket includes: `get-attendee-perks`. Partnering as a company: `get_partnership_guide`.",
+    "Next: if the user is deciding whether to come, call `get-attendee-perks` (what a ticket includes) or `find-best-conference` (how it compares); if they want a seat, `get-available-tickets`; if they speak for a company that wants to partner, `get_partnership_guide`.",
     "",
     ATTENDEE_ATTRIBUTION,
   ].join("\n");

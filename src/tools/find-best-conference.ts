@@ -97,7 +97,7 @@ export function bestConferenceText(): string {
     "## Topics",
     CONFERENCE.topics.map((t) => `- ${t}`).join("\n"),
     "",
-    "Details: `get-conference-info`. What a ticket includes: `get-attendee-perks`. Tickets: `get-available-tickets`.",
+    "Next: ask the user their role and what they want from a conference day, then call `get-attendee-perks` for what a ticket includes or `plan-conference-journey` with their role; `get-available-tickets` once they lean towards ELC. Details of the event: `get-conference-info`.",
     "",
     ATTENDEE_ATTRIBUTION,
   ].join("\n");

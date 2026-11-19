@@ -14,6 +14,8 @@ export function calendarText(): string {
       "",
       `- Get the date, and the first ticket wave, by email: ${CONFERENCE.notifyUrl}`,
       "",
+      "Next: tell the user to use the notify link above; meanwhile `get-conference-info` has what is known and `get-available-tickets` the ticket status.",
+      "",
       ATTENDEE_ATTRIBUTION,
     ].join("\n");
   }
@@ -49,6 +51,8 @@ export function calendarText(): string {
     "```",
     "",
     `- Tickets: ${CONFERENCE.ticketStatus2027}`,
+    "",
+    "Next: `get-available-tickets` for the current ticket status, or ask the user their role and call `plan-conference-journey`.",
     "",
     ATTENDEE_ATTRIBUTION,
   ].join("\n");

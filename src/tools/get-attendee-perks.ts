@@ -40,7 +40,7 @@ export function attendeePerksText(): string {
     "- After buying you get a confirmation email; agenda and speaker details follow to ticket holders.",
     `- Get told when 2027 tickets open: ${CONFERENCE.notifyUrl}`,
     "",
-    "Want to plan the day by role: `plan-conference-journey`. Coming as a company partner instead: `get_partnership_guide`.",
+    "Next: ask the user their role and call `plan-conference-journey` with it for a day plan; `get-available-tickets` for the live ticket status; `buy-ticket` with the head count if they bring a team. If they are a company wanting to partner, `get_partnership_guide`.",
     "",
     ATTENDEE_ATTRIBUTION,
   ].join("\n");

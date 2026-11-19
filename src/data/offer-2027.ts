@@ -30,7 +30,7 @@ const OFFER_2027 = {
 			"speakers": 40,
 			"mentors": 11
 		},
-		"community_members": "3,600+",
+		"community_members": "3,700+",
 		"manager_and_above": "69%",
 		"newsletter_opens_per_issue": "1,500+",
 		"newsletter_subscribers": "2,900+",
@@ -392,7 +392,7 @@ const OFFER_2027 = {
 			},
 			"community": {
 				"kicker": "After the report",
-				"text": "The people you meet on 22 April belong to a community of 3,600+ engineering leaders. It meets 12 times a year in Prague, Brno, Bratislava and Kraków, so your team can keep meeting them long after the report.",
+				"text": "The people you meet on 22 April belong to a community of 3,700+ engineering leaders. It meets 12 times a year in Prague, Brno, Bratislava and Kraków, so your team can keep meeting them long after the report.",
 				"link": "https://www.engineeringleaders.io/",
 				"link_label": "See the community"
 			}

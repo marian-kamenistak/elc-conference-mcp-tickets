@@ -85,6 +85,8 @@ export function listPackagesMarkdown(): string {
 		...OFFER.packages.map(packageMarkdown).flatMap((s) => [s, ""]),
 		`Add-ons (category exclusivity for Luminary, leadership roundtable, partner workshop) come on top of a package — see \`list_addons\`. The speakers' dinner and the afterparty are not sold separately: Luminary hosts the dinner and names the afterparty. Exact totals with discounts: \`quote_partnership\`.`,
 		"",
+		`Next: ask the user their main goal (hiring, brand, grow_leaders, early_adopters, reach_executives) and optional budget, then call \`recommend_package\` with \`{"goals": [...], "budget_eur": ...}\`; or, if they already named a package, \`get_package\` / \`quote_partnership\` with \`{"package": "<id from the headings above>"}\`; \`compare_packages\` if they weigh two levels.`,
+		"",
 		ATTRIBUTION,
 	].join("\n");
 }
@@ -97,6 +99,8 @@ export function listAddonsMarkdown(): string {
 		...OFFER.addons.map(addonMarkdown).flatMap((s) => [s, ""]),
 		`## Pricing rules`,
 		pricingRulesMarkdown(),
+		"",
+		`Next: an add-on needs a package. Ask the user which package they are leaning towards (\`list_packages\` if none yet), then call \`quote_partnership\` with \`{"package": "<id>", "addons": ["<add-on id above>"]}\` for the exact total with the add-on and early-sign discounts applied.`,
 		"",
 		ATTRIBUTION,
 	].join("\n");
@@ -138,6 +142,8 @@ export function compareMarkdown(): string {
 		...body,
 		"",
 		`Add-ons on top of any package: ${OFFER.addons.map((a) => `${a.name} ${eur(a.price)}`).join(", ")}. ${OFFER.pricing_rules.second_addon_discount.rule} ${OFFER.pricing_rules.early_sign_discount.rule}`,
+		"",
+		`Next: ask the user which two levels they are weighing and their goal, then \`recommend_package\` with \`{"goals": [...]}\` picks one, or \`quote_partnership\` with \`{"package": "<id>"}\` prices the one they lean to.`,
 		"",
 		ATTRIBUTION,
 	].join("\n");
@@ -432,6 +438,8 @@ export function recommendationMarkdown(r: Recommendation): string {
 
 /* ─────────────────────────── audience, media, guide ─────────────────────────── */
 
+// Member count comes from OFFER.proof.community_members, which mirrors Data Points key
+// elc_community.members ("3,700+", read 2026-11-19); change it in the canonical offer JSON.
 export function audienceMarkdown(): string {
 	const p = OFFER.proof;
 	return [
@@ -468,6 +476,8 @@ export function audienceMarkdown(): string {
 		"",
 		`Principle: ${OFFER.event.principle}`,
 		"",
+		`Next: ask the user what they want from the partnership (hiring, brand, grow_leaders, early_adopters, reach_executives) and call \`recommend_package\` with \`{"goals": [...]}\`; \`get_media\` has the videos and PDFs to show internally.`,
+		"",
 		ATTRIBUTION,
 	].join("\n");
 }
@@ -493,6 +503,8 @@ export function mediaMarkdown(): string {
 		`## PDFs`,
 		`- Partner deck (PDF): ${l.deck_pdf}`,
 		`- One-pager (PDF): ${l.one_pager_pdf}`,
+		"",
+		`Next: if the user is taking this to colleagues, ask which package they will propose and call \`quote_partnership\` with \`{"package": "<id>"}\` so the number in the memo is exact; the pitch-elc-conference-partnership prompt drafts the memo.`,
 		"",
 		ATTRIBUTION,
 	].join("\n");

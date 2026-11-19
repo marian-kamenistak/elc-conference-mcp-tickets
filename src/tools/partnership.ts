@@ -89,7 +89,7 @@ export function registerPartnership(server: McpServer, opts: PartnershipOptions 
 			annotations: READ_ONLY,
 		},
 		withArgs("get_package", PACKAGE_SHAPE, ({ id }) =>
-			text([packageMarkdown(findPackage(id)!), "", `Exact total with add-ons and discounts: \`quote_partnership\`.`, "", ATTRIBUTION].join("\n")),
+			text([packageMarkdown(findPackage(id)!), "", `Next: \`quote_partnership\` with \`{"package": "${id}"}\` for the exact total with add-ons and the early-sign discount (\`list_addons\` shows what can go on top), or \`compare_packages\` to set it against the others.`, "", ATTRIBUTION].join("\n")),
 		),
 	);
 
@@ -152,7 +152,7 @@ export function registerPartnership(server: McpServer, opts: PartnershipOptions 
 		withArgs("quote_partnership", QUOTE_SHAPE, (args) => {
 			const r = quotePartnership(args, todayPrague());
 			if (!r.ok) return text(r.error, true);
-			return { content: [{ type: "text", text: quoteMarkdown(r.quote) }, { type: "text", text: JSON.stringify(r.quote) }] };
+			return text(quoteMarkdown(r.quote));
 		}),
 	);
 
