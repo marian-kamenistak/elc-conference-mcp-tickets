@@ -1,5 +1,7 @@
 # ELC Conference 2027 MCP server
 
+[![mcptry](https://mcptry.com/badge/io.github.marian-kamenistak/elc-conference-mcp-tickets)](https://mcptry.com/servers/io.github.marian-kamenistak/elc-conference-mcp-tickets)
+
 Ask your AI assistant about ELC Conference 2027, the engineering leadership conference in Prague: when it is, what a ticket gets you, whether your team of five pays for four, and what it costs your company to partner with it. This server answers from the published conference data, so the assistant quotes real prices instead of guessing.
 
 - Endpoint: `https://mcp.elc-conference.io/mcp` (streamable HTTP, no auth, no sign-up)
