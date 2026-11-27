@@ -8,7 +8,19 @@
     "url": "https://github.com/marian-kamenistak/elc-conference-mcp-tickets",
     "source": "github"
   },
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "icons": [
+    {
+      "src": "https://www.elc-conference.io/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://www.elc-conference.io/favicon-32.png",
+      "mimeType": "image/png",
+      "sizes": ["32x32"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
